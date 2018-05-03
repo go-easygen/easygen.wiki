@@ -13,3 +13,8 @@
 ### Internally
 
 - not yet. 
+
+## Permanent URL
+
+- V3: [gopkg.in/easygen.v3](https://gopkg.in/easygen.v3)
+- V2: [gopkg.in/easygen.v2](https://gopkg.in/easygen.v2)
