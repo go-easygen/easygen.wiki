@@ -36,7 +36,7 @@ V2 need to convert the above `easygen.ParseFiles()` to `easygen.NewTemplate()`, 
         tmpl := easygen.NewTemplate().Funcs(easygen.FuncDefs())
 
 	err := easygen.Execute(tmpl, os.Stdout, templateFile, setting)
-	# or the following:
+	// or the following:
         buf := new(bytes.Buffer)
         err := easygen.Execute(tmpl, buf, templateFile, setting)
         check(err)
