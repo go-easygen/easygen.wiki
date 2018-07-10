@@ -7,6 +7,8 @@ https://gopkg.in/easygen.v1
 
 ### Sample code, V1
 
+V1 uses `easygen.ParseFiles`:
+
 ```go
 func exampleV1(templateFile string, config templateData) error {
 	t, err := easygen.ParseFiles(false, templateFile)
@@ -27,6 +29,8 @@ func exampleV1(templateFile string, config templateData) error {
 https://gopkg.in/easygen.v2
 
 ### Sample code, V2
+
+V2 need to convert the above `easygen.ParseFiles` to `easygen.Execute`:
 
 ```go
         tmpl := easygen.NewTemplate().Funcs(easygen.FuncDefs())
