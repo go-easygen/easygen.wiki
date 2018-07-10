@@ -28,4 +28,13 @@ https://gopkg.in/easygen.v2
 
 ### Sample code, V2
 
-See https://github.com/go-easygen/easygen/blob/8022ae39b5b2aa9001f159eeabaa82c7d010474d/example_test.go#L12-L29
+```go
+        tmpl := easygen.NewTemplate().Funcs(easygen.FuncDefs())
+
+        buf := new(bytes.Buffer)
+        err := easygen.Execute(tmpl, buf, templateFile, setting)
+        check(err)
+        return buf.String()
+```
+
+See also, https://github.com/go-easygen/easygen/blob/8022ae39b5b2aa9001f159eeabaa82c7d010474d/example_test.go#L12-L29
