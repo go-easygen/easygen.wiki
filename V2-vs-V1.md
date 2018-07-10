@@ -30,11 +30,13 @@ https://gopkg.in/easygen.v2
 
 ### Sample code, V2
 
-V2 need to convert the above `easygen.ParseFiles` to `easygen.Execute`:
+V2 need to convert the above `easygen.ParseFiles()` to `easygen.NewTemplate()`, and the `easygen.Execute()`'s API changed as well:
 
 ```go
         tmpl := easygen.NewTemplate().Funcs(easygen.FuncDefs())
 
+	err := easygen.Execute(tmpl, os.Stdout, templateFile, setting)
+	# or the following:
         buf := new(bytes.Buffer)
         err := easygen.Execute(tmpl, buf, templateFile, setting)
         check(err)
