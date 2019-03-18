@@ -47,6 +47,6 @@ The colors are: red, blue, white, .
 
 Also check the variation of such transforming:
 
-- [**list1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list1.tmpl): [list1.ref](https://github.com/go-easygen/easygen/blob/master/test/list1.ref), to use quotes in the driving data.
-- [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl): [listfunc1.ref](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.ref), to eliminate the ending dot `.`.
-- [**list0E.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl): [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref), to use environment variables in template. 
+- [**list1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list1.tmpl): [list1.ref](https://github.com/go-easygen/easygen/blob/master/test/list1.ref), to use quotes in the driving data
+- [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl): [listfunc1.ref](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.ref), to eliminate the ending dot "`.`"
+- [**list0E.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl): [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref), to use environment variables in template 
