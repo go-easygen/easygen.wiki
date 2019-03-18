@@ -47,5 +47,5 @@ The colors are: red, blue, white, .
 
 Also check the variation of such transforming:
 
-- [list1.tmpl](https://github.com/go-easygen/easygen/blob/master/test/list1.tmpl): [list1.ref](https://github.com/go-easygen/easygen/blob/master/test/list1.ref)
-- [list0E.tmpl](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl): [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref):
+- [**list1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list1.tmpl): [list1.ref](https://github.com/go-easygen/easygen/blob/master/test/list1.ref)
+- [**list0E.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl): [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref)
