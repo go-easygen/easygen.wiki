@@ -50,3 +50,50 @@ Also check the variation of such transforming:
 - [**list1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list1.tmpl): [list1.ref](https://github.com/go-easygen/easygen/blob/master/test/list1.ref), to use quotes in the driving data
 - [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl): [listfunc1.ref](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.ref), to eliminate the last comma "`,`" before the end
 - [**list0E.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl): [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref), to use environment variables in template 
+
+### Real-life Example
+
+To generate [`sgdisk.sh`](https://github.com/go-easygen/easygen/blob/master/test/sgdisk.sh) like the following, check out its
+
+#### driving data: [sgdisk.yaml](https://github.com/go-easygen/easygen/blob/master/test/sgdisk.yaml)
+
+```
+Disk: /dev/sdb
+
+Partitions:
+  - Name: bios_boot
+    Type: ef02
+    Size: +200M
+
+  - Name: linux_boot
+    Type: 8300
+    Size: +20G
+
+  - Name: windows
+    Type: "0700"
+    Size: +30G
+
+  - Name: linux_swap
+    Type: 8200
+    Size: +10G
+
+  - Name: os1
+    Type: 8300
+    Size: +12G
+. . .
+```
+
+#### template: [sgdisk.tmpl](https://github.com/go-easygen/easygen/blob/master/test/sgdisk.tmpl)
+
+```
+ # format {{.Disk}} as GPT, GUID Partition Table
+ sgdisk -Z {{.Disk}}
+{{range .Partitions}}
+ sgdisk -n 0:0:{{.Size}} -t 0:{{.Type}} -c 0:"{{.Name}}" {{$.Disk}}{{end}}
+
+ sgdisk -p {{.Disk}}
+
+ # inform the OS of partition table changes
+ partprobe {{.Disk}}
+ fdisk -l {{.Disk}}
+```
