@@ -16,8 +16,8 @@ As planned in [issues#23](https://github.com/go-easygen/easygen/issues/23):
 
 Note in the above plan, _"the current usage"_ refers to the **V3** behavior, while _"the new usage"_ refers to the planned **V4** behavior.
 
-Basically, the change is 
+Basically, the change 
 
-- only at external command line option level, except for
+- is only at external command line option level, except for
 - [func `Process`](https://godoc.org/gopkg.in/easygen.v4#Process), which was using the V3's calling convention and *only* works properly in V4+ in the case that there is only one fileName passed to it. If need to pass more files, use [`Process2()`](https://godoc.org/github.com/go-easygen/easygen#Process2) instead. Check out the [Process Example](https://github.com/go-easygen/easygen/blob/88e5f1088c5b98a31a0a2e69ea04e3c1eac9dc2a/example_test.go#L16-L17) in which `Process2()` is used right after `Process()` to give the same result.
 - other than that, [`Process2()`](https://godoc.org/github.com/go-easygen/easygen#Process2) can read `.json` data under the hood now. 
