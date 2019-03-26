@@ -12,7 +12,7 @@ ColorRed:   red
 ColorBlue:  blue 
 ColorWhite: white
 
-# Simple array variable
+# Simple string, to demo the string `split` function
 Colorlist: red blue white
 
 # Array variable in normal way
