@@ -15,3 +15,5 @@ As planned in [issues#23](https://github.com/go-easygen/easygen/issues/23):
 > - for the current usage of `easygen -tf name YamlFileName` (or  `easygen -tf name f1 f2 etc`), the new usage will be `easygen name YamlFileName`. I.e., there won't be the `-tf` option any more. 
 
 Note in the above plan, _"the current usage"_ refers to the **V3** behavior, while _"the new usage"_ refers to the planned **V4** behavior.
+
+Basically, the change is only at external command line option level, except for [func `Process`](https://godoc.org/gopkg.in/easygen.v4#Process), which was using the V3's calling convention and *only* works properly in V4+ in the case that there is only one fileName passed to it. If need to pass more files, use [`Process2()`](https://godoc.org/github.com/go-easygen/easygen#Process2) instead.
