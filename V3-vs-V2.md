@@ -7,7 +7,7 @@
 
 ### API
 
-- ENV access changed from `{{.ENV.SHELL}}` to `{{ENV "SHELL"}}`. Details at https://github.com/go-easygen/easygen/issues/21.
+- ENV access changed from `{{$.ENV.SHELL}}` to `{{ENV "SHELL"}}`. Details at https://github.com/go-easygen/easygen/issues/21.
 - The fundamental data type changed to accept any arbitrary data, just like the text Template does
 
 ### Internally
