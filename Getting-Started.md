@@ -56,7 +56,7 @@ Also check the variation of such transforming:
 
 The [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl) showcases using some basic easygen builtin functions. What else are the easygen builtin functions? 
 
-The [full list is available here](https://github.com/go-easygen/easygen/issues/25). 
+The [full list of easygen builtin functions is available here](https://github.com/go-easygen/easygen/issues/25). 
 
 ### Real-life Example
 
