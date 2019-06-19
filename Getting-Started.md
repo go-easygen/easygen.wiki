@@ -52,6 +52,12 @@ Also check the variation of such transforming:
 - [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl): [listfunc1.ref](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.ref), to eliminate the last comma "`,`" before the end
 - [**list0E.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl): [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref), to use environment variables in template 
 
+## Builtin Functions
+
+The [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl) showcases using some basic easygen builtin functions. What else are the easygen builtin functions? 
+
+The [full list is available here](https://github.com/go-easygen/easygen/issues/25). 
+
 ### Real-life Example
 
 To generate [`sgdisk.sh`](https://github.com/go-easygen/easygen/blob/master/test/sgdisk.sh) like the following, 
