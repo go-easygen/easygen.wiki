@@ -39,7 +39,7 @@ Finally, to use `easygen.NewTemplate()` to init a new template, with all the `ea
 
 ```go
         tmpl0 := easygen.NewTemplate().Customize()
-        tmpl := tmpl0.Funcs(easygen.FuncDefs()).Funcs(egVar.FuncDefs()).Funcs(egCal.FuncDefs())
+        tmpl := tmpl0.Funcs(easygen.FuncDefs()).Funcs(egVar.FuncDefs()).Funcs(egCal.FuncDefs()).Funcs(egFilePath.FuncDefs())
 
 ```
 
