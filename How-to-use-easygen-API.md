@@ -1,4 +1,4 @@
-easygen's API has been the same since V2. I.e., use `easygen.NewTemplate()` to init a new template:
+easygen's API has been the same since V2. I.e., use `easygen.NewTemplate()` to init a new template, with the built-in base template functions:
 
 ```go
         tmpl := easygen.NewTemplate().Funcs(easygen.FuncDefs())
@@ -19,13 +19,31 @@ Or, to get the result into variable, use the following:
         return buf.String()
 ```
 
-to directly use template string instead of template file, use the following:
+To directly use template string instead of template file, use the following:
 
 ```go
         buf := new(bytes.Buffer)
         err := easygen.Process0(tmpl, buf, templateStr, yamlFileName)
 ```
 
+To directly use template string on variable (without an input data file), use the following:
+
+```go
+        var b strings.Builder
+        err := easygen.Execute0(tmpl, &b, templateStr, dataOfAnyType)
+```
+
+See the Example under [`Execute0()` godoc](https://godoc.org/github.com/go-easygen/easygen#Execute0) for full code. 
+
+Finally, to use `easygen.NewTemplate()` to init a new template, with all the `easygen` provided template functions:
+
+```go
+        tmpl0 := easygen.NewTemplate().Customize()
+        tmpl := tmpl0.Funcs(easygen.FuncDefs()).Funcs(egVar.FuncDefs()).Funcs(egCal.FuncDefs())
+
+```
+
+See the Example under [`Execute()` godoc](https://godoc.org/github.com/go-easygen/easygen#Execute) for full code. 
 
 See also, 
 
