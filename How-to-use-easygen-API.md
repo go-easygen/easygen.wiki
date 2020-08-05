@@ -1,14 +1,20 @@
+## Init
+
 easygen's API has been the same since V2. I.e., use `easygen.NewTemplate()` to init a new template, with the built-in base template functions:
 
 ```go
         tmpl := easygen.NewTemplate().Funcs(easygen.FuncDefs())
 ```
 
+## Execute
+
 then use `easygen.Execute()`:
 
 ```go
 	err := easygen.Execute(tmpl, os.Stdout, templateFile, settingVar)
 ```
+
+### To variable
 
 Or, to get the result into variable, use the following:
 
@@ -19,12 +25,16 @@ Or, to get the result into variable, use the following:
         return buf.String()
 ```
 
+## Using template string
+
 To directly use template string instead of template file, use the following:
 
 ```go
         buf := new(bytes.Buffer)
         err := easygen.Process0(tmpl, buf, templateStr, yamlFileName)
 ```
+
+## Execute0, zero template file and data file
 
 To directly use template string on variable (without an input data file), use the following:
 
