@@ -33,7 +33,7 @@ Cars:
 
 ## Examples
 
-### [list0.tmpl](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl)
+### [list0.tmpl](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl) from test cases
 
 ```
 The colors are: {{range .Colors}}{{.}}, {{end}}.
@@ -45,7 +45,7 @@ The result is in [list0.ref](https://github.com/go-easygen/easygen/blob/master/t
 The colors are: red, blue, white, .
 ```
 
-### Examples from test cases
+### Examples from other test cases
 
 Also check the variation of such transforming:
 
