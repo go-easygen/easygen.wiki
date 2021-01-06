@@ -137,6 +137,10 @@ Partitions:
 
 See [Testing the templates on the fly](https://github.com/go-easygen/easygen/blob/master/using_easygen.md#testing-the-templates-on-the-fly)
 
+### How to include nested templates from other files
+
+See [How to include nested templates from other files](https://github.com/go-easygen/easygen/wiki/How-to-include-nested-templates-from-other-files)
+
 ### Jump start the cli based projects
 
 See [Jump start the cli based project](https://github.com/go-easygen/easygen/blob/master/cli-project.md#jump-start-the-cli-based-project)
