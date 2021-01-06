@@ -126,3 +126,7 @@ Partitions:
  partprobe {{.Disk}}
  fdisk -l {{.Disk}}
 ```
+
+## Testing the templates on the fly
+
+See [Testing the templates on the fly](https://github.com/go-easygen/easygen/blob/master/using_easygen.md#testing-the-templates-on-the-fly)
