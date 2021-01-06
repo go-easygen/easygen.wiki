@@ -9,7 +9,7 @@ has been shipped on {{ .ShipDate }}.
 {{ template "footer" }}
 ```
 
-The driving data format is simple, and can be easily guess from the template, as shown in the [nested_data.yaml](https://github.com/go-easygen/easygen/blob/master/test/nested_data.yaml) file:
+The driving data format is simple, and can be easily guessed from the template, as shown in the [nested_data.yaml](https://github.com/go-easygen/easygen/blob/master/test/nested_data.yaml) file:
 
 ```yaml
 Name: Sam
