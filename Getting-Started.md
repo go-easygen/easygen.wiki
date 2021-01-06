@@ -127,6 +127,12 @@ Partitions:
  fdisk -l {{.Disk}}
 ```
 
-## Testing the templates on the fly
+## Continue Reading
+
+### Testing the templates on the fly
 
 See [Testing the templates on the fly](https://github.com/go-easygen/easygen/blob/master/using_easygen.md#testing-the-templates-on-the-fly)
+
+### Jump start the cli based projects
+
+See [Jump start the cli based project](https://github.com/go-easygen/easygen/blob/master/cli-project.md#jump-start-the-cli-based-project)
