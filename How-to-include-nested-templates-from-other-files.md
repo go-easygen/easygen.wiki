@@ -66,7 +66,7 @@ The `template` action used to include nested templates also allows a second para
 {{end}}
 ```
 
-Example in `easygen` test case:
+Example in `easygen` test case ( [sgdisk-emb.tmpl](https://github.com/go-easygen/easygen/blob/master/test/sgdisk-emb.tmpl) & [sgdisk-inc.tmpl](https://github.com/go-easygen/easygen/blob/master/test/sgdisk-inc.tmpl) ):
 
 ```
 $ easygen sgdisk-emb,sgdisk-inc sgdisk
