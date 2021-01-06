@@ -17,7 +17,7 @@ OrderNumber: 123456
 ShipDate: "Wednesday, January 06, 2021"
 ````
 
-To put them together, use the following command, which is a short form for equally working `easygen nested_header.tmpl,nested_footer.tmpl,nested_thanks.tmpl nested_data.yaml`:
+To put them together, use the following command, which is a short form for the equally working `easygen nested_header.tmpl,nested_footer.tmpl,nested_thanks.tmpl nested_data.yaml` command:
 
 `easygen nested_header,nested_footer,nested_thanks nested_data`
 
