@@ -43,4 +43,4 @@ Ph: 818-555-0123 Email: orders@widgetco.com
 
 Check out the [nested_header.tmpl](https://github.com/go-easygen/easygen/blob/master/test/nested_header.tmpl) and  [nested_footer.tmpl](https://github.com/go-easygen/easygen/blob/master/test/nested_footer.tmpl) files for more details.
 
-Note, the template and data are based from [this blog post](https://levelup.gitconnected.com/using-go-templates-for-effective-web-development-f7df10b0e4a0).
+Credit: the template and data are based from [this blog post](https://levelup.gitconnected.com/using-go-templates-for-effective-web-development-f7df10b0e4a0).
