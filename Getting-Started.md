@@ -58,7 +58,7 @@ I'll document more of them when I have time...
 
 ## Builtin Functions
 
-The [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl) showcases using some basic easygen builtin functions. What else are the easygen builtin functions? 
+The above [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl) example showcases using some basic easygen builtin functions. What else are the easygen builtin functions? 
 
 The [full list of easygen builtin functions is available here](https://github.com/go-easygen/easygen/issues/25). 
 
