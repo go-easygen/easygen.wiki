@@ -1,4 +1,4 @@
-To include other templates from within templates, there exist a template function to be used inside template tags, which takes a “template name” and optionally a data cursor. For example, this [nested_thanks.tmpl](https://github.com/go-easygen/easygen/blob/master/test/nested_thanks.tmpl) file:
+To include other Go templates from within templates, there exist a template function to be used inside template tags, which takes a “template name” and optionally a data cursor. For example, this [nested_thanks.tmpl](https://github.com/go-easygen/easygen/blob/master/test/nested_thanks.tmpl) file:
 
 ```go
 {{ template "header" }}
