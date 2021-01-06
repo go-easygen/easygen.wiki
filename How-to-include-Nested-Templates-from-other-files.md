@@ -34,7 +34,7 @@ Thank you for your order! Your order number is 123456 and it
 has been shipped on Wednesday, January 06, 2021.
 
 
-2021-01-08
+2021-01-06
 
 Thank you for your business,
 WidgetCo Order Fulfillment Department
