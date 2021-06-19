@@ -1,3 +1,7 @@
+_"easygen's template is the advanced version of XML's XSLT (eXtensible Stylesheet Language Transformations) but applies to `YAML` or `JSON`"_.
+
+Here is an example that illustrate so.
+
 ## About Awesome Emacs Keymap
 
 - The [**Awesome Emacs Keymap**](https://marketplace.visualstudio.com/items?itemName=tuttieee.emacs-mcx) is available from Visual Studio Marketplace.
