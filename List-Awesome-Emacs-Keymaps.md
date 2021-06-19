@@ -30,10 +30,11 @@ All above can be done in:
 - Convert the json to plain text using `easygen`.
 - Translate from the Awesome Emacs Keymap keybindings naming convention to Emacs'.
 - Remove `C-g` from the list.
+- Prefix all `startRectCommand` commands with `C-x r`.
 
 All above are done in:
 
-`easygen test/mcx-vscode-emacs.tmpl /tmp/mcx.json | sed 's/ctrl+/C-/g; s/meta+/M-/g; s/shift+/S-/g; /^C-g\t/d;'`
+`easygen test/mcx-vscode-emacs.tmpl /tmp/mcx.json | sed 's/ctrl+/C-/g; s/meta+/M-/g; s/shift+/S-/g; /^C-g\t/d; /Rectangle/s/^/C-x r /;'`
 
 ### Explantion
 
@@ -186,12 +187,12 @@ escape space    setMarkCommand
 C-x C-x exchangePointAndMark
 C-x space       rectangleMarkMode
 C-x r   startRectCommand
-k       killRectangle
-y       yankRectangle
-d       deleteRectangle
-M-w     copyRectangleAsKill
-o       openRectangle
-c       clearRectangle
+C-x r k killRectangle
+C-x r y yankRectangle
+C-x r d deleteRectangle
+C-x r M-w       copyRectangleAsKill
+C-x r o openRectangle
+C-x r c clearRectangle
 C-'     editor.action.triggerSuggest
 C-'     toggleSuggestionDetails
 M-/     editor.action.triggerSuggest
