@@ -88,6 +88,7 @@ The content of [`test/mcx-vscode-emacs.tmpl`](https://github.com/go-easygen/easy
 Notes:
 
 - The `{{range .Keybindings}}` loops over all keybindings map entries.
+- Although internally the json values are mapped to `interface{}`, you don't need to [add type assertion `.(string)`](https://stackoverflow.com/questions/27137521/how-to-convert-interface-to-string) when using them. See [example here](https://play.golang.org/p/e7e2DoGDP2_u).
 - The `{{- if .Command }}` is necessary because there are cases that there is no `"Command"` key/value pair. See line 9~11 in above `/tmp/mcx.json` output. Without it, will get error:
 
   `[easygen] Fatal error - template: mcx-vscode-emacs.tmpl:2:7: executing "mcx-vscode-emacs.tmpl" at <ne .Command "isearchExit">: error calling ne: incompatible types for comparison`
