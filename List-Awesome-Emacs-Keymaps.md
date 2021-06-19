@@ -92,3 +92,135 @@ Notes:
 - When there are multiple key maps, output each keybindings on its own, in separated lines, that's what the `{{range .Keys}}` loop is for.
 - The `{{.Command}}` can be directly used in the single key map case, however, within the `{{range .Keys}}` loop, the `{{.Command}}` is no longer accessible because it resides outside of `Keys` array. Thus need to define the `{{$Command := .Command }}` variable so that it can be used within the `{{range .Keys}}` loop.
 
+## Final Result
+
+<details>
+<summary>
+Final Result of the Awesome Emacs Keymap keybindings in plain text
+</summary>
+
+```
+C-u     universalArgument
+right   forwardChar
+C-f     forwardChar
+left    backwardChar
+C-b     backwardChar
+up      previousLine
+C-p     previousLine
+up      selectPrevSuggestion
+C-p     selectPrevSuggestion
+up      showPrevParameterHint
+C-p     showPrevParameterHint
+down    nextLine
+C-n     nextLine
+down    selectNextSuggestion
+C-n     selectNextSuggestion
+down    showNextParameterHint
+C-n     showNextParameterHint
+home    moveBeginningOfLine
+C-a     moveBeginningOfLine
+end     moveEndOfLine
+C-e     moveEndOfLine
+M-f     forwardWord
+M-b     backwardWord
+M-m     backToIndentation
+pagedown        scrollUpCommand
+C-v     scrollUpCommand
+pageup  scrollDownCommand
+M-v     scrollDownCommand
+M-S-[   backwardParagraph
+M-S-]   forwardParagraph
+M-S-.   endOfBuffer
+M-S-,   beginningOfBuffer
+M-g M-g workbench.action.gotoLine
+M-g g   workbench.action.gotoLine
+escape g        workbench.action.gotoLine
+M-g n   editor.action.marker.next
+M-g M-n editor.action.marker.next
+C-x `   editor.action.marker.next
+M-g p   editor.action.marker.prev
+M-g M-p editor.action.marker.prev
+C-l     recenterTopBottom
+C-s     isearchForward
+C-s     editor.action.nextMatchFindAction
+C-r     isearchBackward
+C-r     editor.action.previousMatchFindAction
+M-S-5   editor.action.startFindReplaceAction
+C-M-n   addSelectionToNextFindMatch
+C-M-p   addSelectionToPreviousFindMatch
+C-d     deleteForwardChar
+C-h     deleteBackwardChar
+M-d     killWord
+M-backspace     backwardKillWord
+C-k     killLine
+C-S-backspace   killWholeLine
+C-w     killRegion
+M-w     copyRegion
+C-y     yank
+M-y     yank-pop
+C-o     lineBreakInsert
+C-m     newLine
+C-j     newLine
+C-x C-o deleteBlankLines
+C-x h   editor.action.selectAll
+C-x u   undo
+C-/     undo
+C-S--   undo
+C-;     editor.action.commentLine
+M-;     editor.action.blockComment
+C-x C-l transformToLowercase
+M-l     transformToLowercase
+C-x C-u transformToUppercase
+M-u     transformToUppercase
+M-c     transformToTitlecase
+M-S-6   executeCommands
+escape  cancel
+escape  cancel
+C-space setMarkCommand
+C-S-2   setMarkCommand
+escape space    setMarkCommand
+C-x C-x exchangePointAndMark
+C-x space       rectangleMarkMode
+C-x r   startRectCommand
+k       killRectangle
+y       yankRectangle
+d       deleteRectangle
+M-w     copyRectangleAsKill
+o       openRectangle
+c       clearRectangle
+C-'     editor.action.triggerSuggest
+C-'     toggleSuggestionDetails
+M-/     editor.action.triggerSuggest
+M-/     toggleSuggestionDetails
+M-x     workbench.action.showCommands
+C-M-space       workbench.action.toggleSidebarVisibility
+C-x C-c workbench.action.closeWindow
+C-x z   workbench.action.toggleZenMode
+C-x C-f workbench.action.quickOpen
+C-x C-s workbench.action.files.save
+C-x C-w workbench.action.files.saveAs
+C-x s   workbench.action.files.saveAll
+C-x C-n workbench.action.newWindow
+C-x b   workbench.action.showAllEditorsByMostRecentlyUsed
+C-x k   workbench.action.closeActiveEditor
+C-x ctrl-k      workbench.action.closeAllEditors
+C-x 0   workbench.action.closeEditorsInGroup
+C-x 1   workbench.action.closeEditorsInOtherGroups
+C-x 2   workbench.action.splitEditorDown
+C-x 3   workbench.action.splitEditorRight
+C-x 4   workbench.action.toggleEditorGroupLayout
+C-x o   workbench.action.navigateEditorGroups
+C-M-f   paredit.forwardSexp
+C-M-b   paredit.backwardSexp
+C-M-k   paredit.killSexp
+C-p     selectPrevQuickFix
+C-n     selectNextQuickFix
+C-p     workbench.action.quickOpenSelectPrevious
+C-n     workbench.action.quickOpenSelectNext
+C-m     workbench.action.acceptSelectedQuickOpenItem
+C-S-'   editor.action.triggerParameterHints
+C-x j   workbench.action.togglePanel
+C-i     executeCommands
+```
+
+</details>
