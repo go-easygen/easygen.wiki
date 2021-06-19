@@ -92,7 +92,7 @@ Notes:
 
   `[easygen] Fatal error - template: mcx-vscode-emacs.tmpl:2:7: executing "mcx-vscode-emacs.tmpl" at <ne .Command "isearchExit">: error calling ne: incompatible types for comparison`
 
-- Although internally the json values are mapped to `interface{}`, you don't need to [add type assertion `.(string)`](https://stackoverflow.com/questions/27137521/how-to-convert-interface-to-string) when using them. See [example here](https://play.golang.org/p/e7e2DoGDP2_u), which can be a helpful starting point if you need to troubleshoot some weird cases like the above error.
+- Although internally the json values are mapped to `interface{}`, you don't need to [add type assertion `.(string)`](https://stackoverflow.com/questions/27137521/how-to-convert-interface-to-string) when using them. See [example here](https://play.golang.org/p/XGw5jqm6RwC), which can be a helpful starting point if you need to troubleshoot some weird cases like the above error.
 - Due to Awesome Emacs Keymap internal logic, the same keybindings map might show up twice, e.g. line `14` and `19` in above `/tmp/mcx.json` output, so need to filter out the repeated entry. That's why the `{{ if ne .Command "isearchExit" -}}` condition is there.
 - When Awesome Emacs Keymap keybindings only has a single key map, it'll be defined with key "`Key`"; however, when there are multiple key maps, then will be defined in array with the key of "`Keys`". Thus an `if/else` condition is necessary.
 - When there are multiple key maps, output each keybindings on its own, in separated lines, that's what the `{{range .Keys}}` loop is for.
