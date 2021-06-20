@@ -1,4 +1,4 @@
-_"easygen's template is the advanced version of XML's XSLT (eXtensible Stylesheet Language Transformations) but applies to `YAML` or `JSON`"_.
+_"`easygen` (and its template) is to `YAML` or `JSON` what `XSLT` (and its eXtensible Stylesheet Language Transformations rule) is to `XML`, but only more flexible and advanced"_.
 
 Here is an example that illustrate so.
 
