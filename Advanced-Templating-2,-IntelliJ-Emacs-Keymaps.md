@@ -4,6 +4,7 @@
 - IntelliJ Keymaps files are in the form of `XML`; i.e., I had to make a choice of weather to use `XSLT` to process it, or use my favorite `easygen`.
 - The decision is not that hard to made, as I believe what `easygen` can/have achieved is nearly impossible for `XSLT` to match up, although I'd be happy to see anyone to correct me on it.
 - The following is the journal of me using `easygen` to PK `XSLT`. 
+- The reason and end goal of this process is blogged in [_"Settling the Key bindings war"_](https://dev.to/suntong/settling-the-key-bindings-war-46jc).
 
 ## IntelliJ-Emacs Keymaps
 
