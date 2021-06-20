@@ -43,3 +43,21 @@ All above are done in:
 
 Note the second time it is `tee -a`, append. 
 
+### Explantion
+
+The content of [`test/IntelliJ-Emacs.tmpl`](https://github.com/go-easygen/easygen/blob/master/test/IntelliJ-Emacs.tmpl) is:
+
+```
+{{range .Action -}}
+{{if eq "map[string]interface {}" (printf "%T" .Shortcut) }}{{.Shortcut.FirstKS}}{{if .Shortcut.SecondKS}} {{.Shortcut.SecondKS}}{{end}}	{{.Id}}
+{{else}}{{ $Id := .Id -}}
+{{range .Shortcut}}{{.FirstKS}}{{if .SecondKS}} {{.SecondKS}}{{end}}	{{$Id}}
+{{end}}{{end}}{{end}}
+```
+
+<a name="notes"/>
+Notes:
+
+- Take a look at the [Awesome Emacs Keymap template notes](https://github.com/go-easygen/easygen/wiki/Advanced-Templating,-List-Awesome-Emacs-Keymaps#notes) first if you haven't yet.
+- Unlike Awesome Emacs Keymap definition, which separates the cases of single key map and multiple key maps with different keys, `IntelliJ` uses the same key for both cases. In above template, checking for single key map is done by `{{if eq "map[string]interface {}" (printf "%T" .Shortcut) }}`.
+- It was so difficult to get it right in one shot, that I wrote a [test program](https://play.golang.org/p/TAHAMfjKCXT) to test the templating out before putting it into the `easygen` template file. This [test program](https://play.golang.org/p/TAHAMfjKCXT) is the full blown program that starts from reading `json`, which can surely help if you need to troubleshoot your `json` reading & interpreting issues.
