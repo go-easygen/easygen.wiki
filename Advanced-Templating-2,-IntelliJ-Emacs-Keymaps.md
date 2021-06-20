@@ -1238,7 +1238,7 @@ Json data of the Awesome Emacs Keymap keybindings
 Json data of the IntelliJ-Emacs Keymap keybindings
 </summary>
 
-```json
+```js
 {
    "Name": "Emacs+",
    "Parent": "Emacs",
