@@ -367,6 +367,8 @@ up	EditorUp
 
 ```
 
+</details>
+
 <details>
 <summary>
 Json data of the Awesome Emacs Keymap keybindings
@@ -1228,6 +1230,8 @@ Json data of the Awesome Emacs Keymap keybindings
   ]
 }
 ```
+
+</details>
 
 <details>
 <summary>
@@ -2171,3 +2175,4 @@ Json data of the IntelliJ-Emacs Keymap keybindings
 }
 ```
 
+</details>
