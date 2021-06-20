@@ -85,7 +85,7 @@ The content of [`test/mcx-vscode-emacs.tmpl`](https://github.com/go-easygen/easy
 {{end}}{{end}}{{end}}{{end}}{{end}}
 ```
 
-<a href='#notes'>&nbsp;</a>
+<a name="notes"/>
 Notes:
 
 - The `{{range .Keybindings}}` loops over all keybindings map entries.
