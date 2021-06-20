@@ -1,3 +1,10 @@
+## Prefix
+
+- _"`easygen` (and its template) is to `YAML` or `JSON` what `XSLT` (and its eXtensible Stylesheet Language Transformations rule) is to `XML`, but only more flexible and advanced"_.
+- IntelliJ Keymaps files are in the form of `XML`; i.e., I had to make a choice of weather to use `XSLT` to process it, or use my favorite `easygen`.
+- The decision is not that hard to made, as I believe what `easygen` can/have achieved is nearly impossible for `XSLT` to match up, although I'd be happy to see anyone to correct me on it.
+- The following is the journal of me using `easygen` to PK `XSLT`. 
+
 ## IntelliJ-Emacs Keymaps
 
 The IntelliJ-Emacs Keymaps has two mappings:
