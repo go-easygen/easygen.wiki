@@ -58,6 +58,9 @@ Also check the variation of such transforming:
 - [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl)  
   to **eliminate the last comma** "`,`" before the end  
   check result: [listfunc1.ref](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.ref)
+- [**listfunc2.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc2.tmpl)  
+  to **rename variables** using **different naming conventions** via [egVar builtin functions](https://github.com/go-easygen/easygen/issues/25#egVar)   
+  check result: [listfunc2.ref](https://github.com/go-easygen/easygen/blob/master/test/listfunc2.ref)
 - [**list0E.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/list0.tmpl)  
   to **use environment variables** in template  
   check result: [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref)
