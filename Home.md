@@ -2,7 +2,7 @@ Welcome to the easygen wiki!
 
 ### Getting Started
 
-- [Getting Started](https://github.com/go-easygen/easygen/wiki/Getting-Started)
+- [Getting Started](https://github.com/go-easygen/easygen/wiki/00-Getting-Started)
 
 ### Template examples listed in [Getting Started](https://github.com/go-easygen/easygen/wiki/Getting-Started)
 
