@@ -67,6 +67,9 @@ Also check the variation of such transforming:
 
 I'll document more of them when I have time...
 
+- To fix `<no value>` in the output, just use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}`.  
+  E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"
+
 ## Builtin Functions
 
 The above [**listfunc1.tmpl**](https://github.com/go-easygen/easygen/blob/master/test/listfunc1.tmpl) example showcases using some basic easygen builtin functions. What else are the easygen builtin functions? 
