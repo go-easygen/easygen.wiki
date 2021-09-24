@@ -49,7 +49,7 @@ Credit: the template and data are based from [this blog post](https://levelup.gi
 
 ### Passing Variables between Templates
 
-The `template` action used to include nested templates also allows a second parameter to pass data to the nested template. Like the following example from [here](https://curtisvermeeren.github.io/2017/09/14/Golang-Templates-Cheatsheet#nesting) (Noticed that it was gone as of 2021-09-20, so putting my personal cache [here](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet)):
+The `template` action used to include nested templates also allows a second parameter to pass data to the nested template. Like the following example from [here](https://curtisvermeeren.github.io/2017/09/14/Golang-Templates-Cheatsheet#nesting) (Noticed that it was gone as of 2021-09-20, so putting my personal cache [here](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#passing-variables-between-templates)):
 
 ```go
 // Define a nested template called header
