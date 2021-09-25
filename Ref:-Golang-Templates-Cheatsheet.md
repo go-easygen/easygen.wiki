@@ -7,6 +7,45 @@ The Go standard library provides a set of packages to generate output. The [tex
 
 * * * * *
 
+Table of Contents
+-----------------
+
+- [Parsing and Creating Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#parsing-and-creating-templates)
+  * [Naming Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#naming-templates)
+  * [Creating a Template](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#creating-a-template)
+  * [Parsing Multiple Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#parsing-multiple-templates)
+- [Executing Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#executing-templates)
+  * [Execute a Single Template](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#execute-a-single-template)
+  * [Executing a Named Template](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#executing-a-named-template)
+- [Template Encoding and HTML](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#template-encoding-and-html)
+  * [Contextual Encoding](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#contextual-encoding)
+  * [Safe Strings and HTML Comments](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#safe-strings-and-html-comments)
+- [Template Variables](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#template-variables)
+  * [The dot character (.)](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#the-dot-character-)
+  * [Variables in Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#variables-in-templates)
+- [Template Actions](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#template-actions)
+  * [If/Else Statements](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#ifelse-statements)
+  * [Removing Whitespace](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#removing-whitespace)
+  * [Range Blocks](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#range-blocks)
+- [Template Functions](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#template-functions)
+  * [Indexing structures in Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#indexing-structures-in-templates)
+  * [The and Function](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#theandfunction)
+  * [The or Function](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#theorfunction)
+  * [The not Function](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#thenotfunction)
+- [Template Comparison Functions](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#template-comparison-functions)
+  * [Comparisons](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#comparisons)
+- [Nested Templates and Layouts](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#nested-templates-and-layouts)
+  * [Nesting Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#nesting-templates)
+  * [Passing Variables between Templates](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#passing-variables-between-templates)
+  * [Creating Layouts](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#creating-layouts)
+- [Templates Calling Functions](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#templates-calling-functions)
+  * [Function Variables (calling struct methods)](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#function-variables-calling-struct-methods)
+  * [Function Variables (call)](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#function-variables-call)
+  * [Custom Functions](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#custom-functions)
+  * [Custom Functions (Globally)](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#custom-functions-globally)
+
+* * * * *
+
 
 Parsing and Creating Templates
 ------------------------------
