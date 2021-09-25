@@ -23,7 +23,7 @@ Welcome to the easygen wiki!
   to **use environment variables** in template  
   check result: [list0E.ref](https://github.com/go-easygen/easygen/blob/master/test/list0E.ref)
 
-Also, [Golang Templates Cheatsheet](https://curtisvermeeren.github.io/2017/09/14/Golang-Templates-Cheatsheet) could be helpful when composing your template.
+Also, [~~Golang Templates Cheatsheet~~](https://curtisvermeeren.github.io/2017/09/14/Golang-Templates-Cheatsheet)(now mirrored [here](https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet)) could be helpful when composing your template.
 
 ### More Template examples
 
