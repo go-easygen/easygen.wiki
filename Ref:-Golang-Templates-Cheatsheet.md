@@ -3,7 +3,9 @@ Golang Templates Cheatsheet
 
 ##### Posted 14 Sep 2017
 
-The Go standard library provides a set of packages to generate output. The [text/template](https://web.archive.org/web/20200424232450/https://golang.org/pkg/text/template/) package implements templates for generating text output, while the [html/template](https://web.archive.org/web/20200424232450/https://golang.org/pkg/html/template/) package implements templates for generating HTML output that is safe against certain attacks. Both packages use the same interface but the following examples of the core features are directed towards HTML applications.
+_(saved from [curtisvermeeren.github.io](https://curtisvermeeren.github.io/2017/09/14/Golang-Templates-Cheatsheet#nesting))_
+
+The Go standard library provides a set of packages to generate output. The [text/template](https://golang.org/pkg/text/template/) package implements templates for generating text output, while the [html/template](https://golang.org/pkg/html/template/) package implements templates for generating HTML output that is safe against certain attacks. Both packages use the same interface but the following examples of the core features are directed towards HTML applications.
 
 * * * * *
 
@@ -52,7 +54,7 @@ Parsing and Creating Templates
 
 #### Naming Templates
 
-There is no defined file extension for Go templates. One of the most popular is `.tmpl` supported by vim-go and [referenced in the text/template godocs](https://web.archive.org/web/20200424232450/http://golang.org/pkg/text/template/#example_Template_helpers). The extension `.gohtml` supports syntax highlighting in both Atom and GoSublime editors. Finally analysis of large Go codebases finds that `.tpl` is often used be developers. While the extension is not important it is still good to be consistent within a project for clarity.
+There is no defined file extension for Go templates. One of the most popular is `.tmpl` supported by vim-go and [referenced in the text/template godocs](http://golang.org/pkg/text/template/#example_Template_helpers). The extension `.gohtml` supports syntax highlighting in both Atom and GoSublime editors. Finally analysis of large Go codebases finds that `.tpl` is often used be developers. While the extension is not important it is still good to be consistent within a project for clarity.
 
 * * * * *
 
