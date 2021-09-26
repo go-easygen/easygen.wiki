@@ -1,6 +1,10 @@
 ### Using Nested Templates
 
-To include other Go templates from within templates, there exist a template function to be used inside template tags, which takes a “template name” and optionally a data cursor. For example, this [nested_thanks.tmpl](https://github.com/go-easygen/easygen/blob/master/test/nested_thanks.tmpl) file:
+_**Note**: The following contents are kept for historical references.  
+The **updated** version is moved and available [**here**](https://github.com/go-easygen/easygen/issues/29)_
+
+
+To include other Go templates from within templates, there exist a template function to be used inside template tags, which takes a “template name” and optionally a data cursor. For example:
 
 ```go
 {{ template "header" }}
