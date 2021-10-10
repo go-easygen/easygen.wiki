@@ -86,6 +86,11 @@ echo 'Name: some-init-method' > /tmp/var.yaml
 $ easygen -ts '{{.Name}} {{6 | minus1}} {{minus1 6}} {{clk2lc .Name}} {{clk2uc .Name}}' /tmp/var
 some-init-method 5 5 someInitMethod SomeInitMethod
 
+$ easygen -ts '{{stringsContains .Name "init"}}' /tmp/var
+true
+
+$ easygen -ts '{{stringsContains .Name "foobar"}}' /tmp/var
+false
 
 $ echo 'Name: "%bob'"'"'s file"' | tee /tmp/var.yaml
 Name: "%bob's file"
