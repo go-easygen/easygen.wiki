@@ -86,6 +86,7 @@ echo 'Name: some-init-method' > /tmp/var.yaml
 $ easygen -ts '{{.Name}} {{6 | minus1}} {{minus1 6}} {{clk2lc .Name}} {{clk2uc .Name}}' /tmp/var
 some-init-method 5 5 someInitMethod SomeInitMethod
 
+# More built-in function examples. See https://github.com/go-easygen/easygen/issues/25
 $ easygen -ts '{{stringsContains .Name "init"}}' /tmp/var
 true
 
