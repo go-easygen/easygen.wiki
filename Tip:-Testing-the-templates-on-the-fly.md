@@ -95,6 +95,9 @@ false
 $ easygen -ts '{{if (stringsContains .Name "init")}}"{{.Name}}" contains "init"{{else}} there {{end}}!' /tmp/var
 "some-init-method" contains "init"!
 
+$ easygen -ts '{{if (stringsContains .Name "init")}}"{{.Name}}" splits into: {{range (stringsSplit .Name "-")}}{{.}} {{end}}{{else}} there {{end}}!' /tmp/var
+"some-init-method" splits into: some init method !
+
 $ echo 'Name: "%bob'"'"'s file"' | tee /tmp/var.yaml
 Name: "%bob's file"
 
