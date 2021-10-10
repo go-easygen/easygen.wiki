@@ -92,6 +92,9 @@ true
 $ easygen -ts '{{stringsContains .Name "foobar"}}' /tmp/var
 false
 
+$ easygen -ts '{{if (stringsContains .Name "init")}}"{{.Name}}" contains "init"{{else}} there {{end}}!' /tmp/var
+"some-init-method" contains "init"!
+
 $ echo 'Name: "%bob'"'"'s file"' | tee /tmp/var.yaml
 Name: "%bob's file"
 
