@@ -51,6 +51,9 @@ echo "Age: 16" > /tmp/age.yaml
 $ easygen -ts "{{.Age}}" /tmp/age
 16
 
+$ easygen -ts '{{.Age}} {{ENV "SHELL"}}{{ENV "DISPLAY"}} ({{ENV "NONONO"}})' /tmp/age
+16 /bin/bash:0 ()
+
 $ easygen -ts '{{printf "%x" .Age}}' /tmp/age
 10
 
