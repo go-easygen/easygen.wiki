@@ -32,6 +32,12 @@ Also, [~~Golang Templates Cheatsheet~~](https://curtisvermeeren.github.io/2017/0
 - [How to include nested templates from other files](https://github.com/go-easygen/easygen/wiki/How-to-include-nested-templates-from-other-files)
 - See also [Template Actions and Nested Templates in Go](https://www.calhoun.io/intro-to-templates-p2-actions/) on the internet
 
+### Docs
+
+- [Easygen usage](https://github.com/go-easygen/easygen/wiki/Docs:-Easygen-usage)
+- [Command line flag handling code auto generation](https://github.com/go-easygen/easygen/wiki/Docs:-Command-line-flag-handling-code-auto-generation)
+- [Different easygen (API) Versions](https://github.com/go-easygen/easygen/wiki/Docs:-Different-Versions)
+
 ### Programing
 
 - [How to use easygen API](https://github.com/go-easygen/easygen/wiki/How-to-use-easygen-API)
