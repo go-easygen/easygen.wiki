@@ -36,6 +36,7 @@ Also, [~~Golang Templates Cheatsheet~~](https://curtisvermeeren.github.io/2017/0
 
 - [Easygen usage](https://github.com/go-easygen/easygen/wiki/Docs:-Easygen-usage)
 - [Command line flag handling code auto generation](https://github.com/go-easygen/easygen/wiki/Docs:-Command-line-flag-handling-code-auto-generation)
+- [Easygen is not only for cli but it's a Universal code/text generator](https://github.com/go-easygen/easygen/issues/36)
 - [Different easygen (API) Versions](https://github.com/go-easygen/easygen/wiki/Docs:-Different-Versions)
 
 ### Programing
