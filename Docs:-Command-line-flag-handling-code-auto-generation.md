@@ -58,4 +58,4 @@ See,
 
 ### Overall
 
-If you are still coding go cli handling by hand, take a look at [Are you still coding go cli handling by hand?](https://dev.to/suntong/are-you-still-coding-go-cli-handling-by-hand-5g2h)
+[Are you still coding go cli handling by hand?](https://dev.to/suntong/are-you-still-coding-go-cli-handling-by-hand-5g2h). If so, take a look at the article and rethink the situation over again.
