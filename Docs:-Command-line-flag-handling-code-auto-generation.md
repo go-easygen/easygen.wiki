@@ -23,5 +23,5 @@ We will use the `-ts`, template string, as an example to illustrate. The program
 
 See,
 
-[A cookbook on how to jump-start a `cli` based command line handling program](cli-project.md#cookbook)
+[A cookbook on how to jump-start a `cli` based command line handling program](https://github.com/go-easygen/easygen/wiki/Docs:-Jump-start-the-cli-based-project#cookbook)
 
