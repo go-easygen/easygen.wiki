@@ -25,7 +25,9 @@ The above list was collected, compiled and published on 2015-06-16 I can't claim
 
 ### `easygen` and cli code-gen 
 
-The `easygen` provides a rich set of options to auto-generating Go code for command line parameter handling. Here are them [showing in real code](https://github.com/go-easygen/easygen/issues/35)
+The `easygen` provides a rich set of options to auto-generating Go code for command line parameter handling. 
+
+Here are them [showing in real code](https://github.com/go-easygen/easygen/issues/35).
 
 
 ### `easygen` and itself
@@ -46,7 +48,7 @@ Further implementation details are documented in [Easygen is now coding itself](
 
 ### `easygen` for [`​ffcvt`](https://github.com/suntong/ffcvt)
 
-[Showcasing the power of easygen with ffcvt](https://sfxpt.wordpress.com/2015/08/02/showcasing-the-power-of-easygen-with-ffcvt/) another example of easygen, to auto generate command line parameters handling for [`​ffcvt`](https://github.com/suntong/ffcvt)
+[Showcasing the power of easygen with ffcvt](https://sfxpt.wordpress.com/2015/08/02/showcasing-the-power-of-easygen-with-ffcvt/) is another example of easygen, to auto generate command line parameters handling for [`​ffcvt`](https://github.com/suntong/ffcvt)
 
 ### `cli` based
 
