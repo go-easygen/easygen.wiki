@@ -4,6 +4,26 @@
 
 One practical use of `easygen` is to auto-generating Go code for command line parameter handling, for both [`viper` and `cobra`](https://github.com/suntong/blog/blob/master/GoOptP7-EasyGen.md#easygen-for-code-generation), and Go's [built-in `flag` package](https://sfxpt.wordpress.com/2015/07/04/easygen-is-now-coding-itself/).
 
+### Background - Providing Options for Go Applications
+
+Go syntax might be simple but its available packages are rich and abundant. This short list covers how Go applications can take parameters, and configuration values, touching upon methods from the simplest, the built-in `Args`, all the way to third party packages like viper, which provides the richest set of features available today.
+
+Let's take a look what's out there -- the existing and working sample code. It will be a much easier start than to devour into the man page and trying to piece all nitty-gritty details together to come up with a total solution. So here they are, most are from reputable sources, with best-practices built-in. For example, it is nearly impossible for me to figure out how to make `viper` and `cobra` work together, but anyway, without further ado,
+
+0. [**Accessing Go command line parameters**](https://sfxpt.wordpress.com/2015/06/17/accessing-go-command-line-parameters/)  
+   which starts with `Args` 
+0. [**Passing options to Go from command line**](https://sfxpt.wordpress.com/2015/06/18/passing-options-to-go-from-command-line/)  
+   which focuses on the built-in command line parameters handling option, the built-in `flag` package.
+0. [**TOML - Go De Facto config file**](https://sfxpt.wordpress.com/2015/06/18/toml-go-de-facto-config-file/)  
+   which covers TOML, and also on overcoming its drawbacks
+0. [**Beyond TOML, the Go's De Facto config file**](https://sfxpt.wordpress.com/2015/06/19/beyond-toml-the-gos-de-facto-config-file/)  
+   which introduce a package less well-known but get the job done nice and easily
+0. [**Viper, Go configuration with fangs**](https://sfxpt.wordpress.com/2015/06/25/viper-go-configuration-with-fangs/)  
+   which, of course, touches upon `viper` and with a working example that works with `cobra` together, which you can't find elsewhere easily
+
+The above list was collected, compiled and published on 2015-06-16 I can't claim that all the methods/packages had been covered, but I tried my best, leaving no stone not turned, except for [gonfig](https://github.com/Nomon/gonfig), because it is more for two-way configuration, saving configuration from the running application back, apart from the focus here, which is merely loading/overriding configurations. And I know lots of new Go command line flag handling packages have been created since then.
+
+
 
 ### `easygen` itself
 
