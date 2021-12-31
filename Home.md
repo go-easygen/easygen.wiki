@@ -29,6 +29,7 @@ Also, [~~Golang Templates Cheatsheet~~](https://curtisvermeeren.github.io/2017/0
 
 ### Advanced Template techniques
 
+- [Testing the templates on the fly](https://github.com/go-easygen/easygen/wiki/Tip:-Testing-the-templates-on-the-fly)
 - [How to include nested templates from other files](https://github.com/go-easygen/easygen/wiki/How-to-include-nested-templates-from-other-files)
 - See also [Template Actions and Nested Templates in Go](https://www.calhoun.io/intro-to-templates-p2-actions/) on the internet
 
