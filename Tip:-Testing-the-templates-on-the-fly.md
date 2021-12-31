@@ -121,3 +121,17 @@ $ easygen -ts '{{quote4shell .Name}}' /tmp/var
 '%bob'\''s file'
 
 ```
+
+You can make use any existing test files. E.g., under `/path/to/go-easygen/easygen`:
+
+```
+$ easygen -ts '{{ regexpReplaceAllString .StrTest "(?i)th[eo]se" "the" }}' test/strings.yaml 
+the rights belong to the people
+
+$ easygen -ts '{{ coalesce .StrTest "Something else" }}' test/strings.yaml 
+These rights belong to those people
+
+$ easygen -ts '{{ coalesce .StrEmpty "Something else" }}' test/strings.yaml 
+Something else
+```
+
