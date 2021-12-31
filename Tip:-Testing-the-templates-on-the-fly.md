@@ -7,7 +7,10 @@
     $ EASYGEN_TS='{{.Name}}' easygen /tmp/var
     some-init-method
 
-I.e., with the environment variable `EASYGEN_TS`, the `.tmpl` template file is not used.
+    $ easygen -ts '{{clk2uc .Name}}' /tmp/var
+    SomeInitMethod
+
+I.e., with the environment variable `EASYGEN_TS` or the `-ts` option on cli, the `.tmpl` template file is not used.
 
 Here are more examples:
 
