@@ -67,8 +67,10 @@ Also check the variation of such transforming:
 
 I'll document more of them when I have time...
 
-- To fix `<no value>` in the output, just use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}`.  
+- To fix `<no value>` in the output, 
+  * in plain Go template, just use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}`.  
   E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"
+  * using `easygen` however, there is a simpler approach -- `{{ coalesce .Description "No description" }}`. See [add coalesce example on variables](https://github.com/go-easygen/easygen/commit/ed504a18056dac641798ee80e1bf7d1e7cc50669)
 
 ## Builtin Functions
 
