@@ -9,8 +9,17 @@
 
 I.e., with the environment variable `EASYGEN_TS`, the `.tmpl` template file is not used.
 
+Here are more examples:
+
 	$ EASYGEN_TS='{{.Name}}' easygen -ts '{{clk2uc .Name}}' /tmp/var
 	SomeInitMethod
+	# when both `EASYGEN_TS` environment variable and `-ts` option are provided, the latter takes precedence
+
+	$ easygen -ts '{{$n := sprintf .Name}} {{$n}}' /tmp/var.yaml
+	 some-init-method
+
+	$ easygen -ts '{{$n := sprintf "%s, %.2f" (clk2uc .Name) 12.3456}} {{$n}}' /tmp/var.yaml
+	 SomeInitMethod, 12.35
 	
 	$ easygen -ts '{{substr (clk2uc .Name) 4}}' /tmp/var
 	InitMethod
