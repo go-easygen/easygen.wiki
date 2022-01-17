@@ -137,7 +137,7 @@ Something else
 
 Note,
 
-- The `coalesce` example: `{{ coalesce .Description "No description" }}`. See [add coalesce example on variables](https://github.com/go-easygen/easygen/commit/ed504a18056dac641798ee80e1bf7d1e7cc50669). However, note that it only works for variables that do exist.
+- The `coalesce` example: `{{ coalesce .Description "No description" }}`. See [add coalesce example on variables](https://github.com/go-easygen/easygen/commit/ed504a18056dac641798ee80e1bf7d1e7cc50669). However, note that it [only works for variables that do exist](https://github.com/go-easygen/easygen/commit/23ee6943d7f8396676dcf5a17a4f24a3177fdea6#diff-9a57dd393e1e824eede4281e3d79992597d6ac7ca6925a4eb98ed8eaa7e6f138R214-R219).
 - To fix `<no value>` in the output cause by the none-exist variables, 
   use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}`.  
   E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"
