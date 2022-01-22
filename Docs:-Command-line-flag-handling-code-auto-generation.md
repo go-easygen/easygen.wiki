@@ -50,6 +50,15 @@ Further implementation details are documented in [Easygen is now coding itself](
 
 [Showcasing the power of easygen with ffcvt](https://sfxpt.wordpress.com/2015/08/02/showcasing-the-power-of-easygen-with-ffcvt/) is another example of easygen, to auto generate command line parameters handling for [`​ffcvt`](https://github.com/suntong/ffcvt)
 
+### `go-flags` based
+
+See,
+
+[`easygen` cli code-gen example for go-flags](https://github.com/go-easygen/easygen/issues/46)
+
+and its results at https://github.com/go-easygen/go-flags-demo
+
+
 ### `cli` based
 
 See,
