@@ -16,7 +16,9 @@ Simply display the size as follows `{{ len .YourArray }}`
 
 ### [Compare variables inside Go template](https://stackoverflow.com/questions/44734529/compare-two-variables-inside-go-template)
 
+See 
 
+https://github.com/go-easygen/easygen/wiki/Ref:-Golang-Templates-Cheatsheet#template-comparison-functions
 
 See also, https://medium.com/learning-the-go-programming-language/comparing-values-in-go-8f7b002e767a
 
