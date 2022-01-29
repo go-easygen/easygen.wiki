@@ -146,7 +146,7 @@ Partitions:
 
 ### Testing the templates on the fly
 
-See [Testing the templates on the fly](https://github.com/go-easygen/easygen/blob/master/using_easygen.md#testing-the-templates-on-the-fly)
+See [Testing the templates on the fly](https://github.com/go-easygen/easygen/wiki/Tip:-Testing-the-templates-on-the-fly)
 
 ### How to include nested templates from other files
 
