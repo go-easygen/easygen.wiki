@@ -156,5 +156,5 @@ See [How to include nested templates from other files](https://github.com/go-eas
 
 See 
 
-- [Jump start the cli based project](https://github.com/go-easygen/easygen/blob/master/cli-project.md#jump-start-the-cli-based-project)
+- [Jump start the cli based project](https://github.com/go-easygen/easygen/wiki/Docs:-Jump-start-the-cli-based-project)
 - [`easygen` cli code-gen example for go-flags](https://github.com/go-easygen/easygen/issues/46) and its results at https://github.com/go-easygen/go-flags-demo
