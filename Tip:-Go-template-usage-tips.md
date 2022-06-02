@@ -1,3 +1,18 @@
+### How do I check if an element exist?
+https://stackoverflow.com/questions/34917099/go-template-comparison-operators-on-missing-map-key
+
+> it gives an error if the key doesn't exist
+
+Use the index function:
+
+    {{if eq (index .MyMap "KeyThatDoesntExist") "mystring"}}
+      {{.}}
+    {{end}}
+
+<kbd>[playground example](http://play.golang.org/p/Oh1R904Uxp)</kbd>
+
+The `index` function returns the zero value for the map value type when the key is not in the map.  The zero value for the map in the question is the empty string.
+
 
 ### How do I check the length of an array in Golang templates?
 https://dev-qa.com/1835828/how-do-i-check-the-length-of-an-array-in-golang-html-templates
