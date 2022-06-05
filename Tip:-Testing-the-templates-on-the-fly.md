@@ -147,3 +147,23 @@ Note,
 - To fix `<no value>` in the output cause by the none-exist variables, 
   use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}`.  
   E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"
+
+
+Ref
+
+The [binary comparison operators](https://pkg.go.dev/text/template#hdr-Functions):
+
+```
+eq
+	Returns the boolean truth of arg1 == arg2
+ne
+	Returns the boolean truth of arg1 != arg2
+lt
+	Returns the boolean truth of arg1 < arg2
+le
+	Returns the boolean truth of arg1 <= arg2
+gt
+	Returns the boolean truth of arg1 > arg2
+ge
+	Returns the boolean truth of arg1 >= arg2
+```
