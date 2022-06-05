@@ -69,6 +69,9 @@ $ easygen -ts '{{$age := .Age}}{{$age}}' /tmp/age
 $ easygen -ts '{{.Age}} {{ENV "SHELL"}}{{ENV "DISPLAY"}} ({{ENV "NONONO"}})' /tmp/age
 16 /bin/bash:0 ()
 
+$ easygen -ts '{{ if eq (ENV "SHELL") "/bin/bash" }}Shell is bash{{end}}; {{ if ne (ENV "DISPLAY") "" }}DISPLAY is set{{end}}' /tmp/age
+Shell is bash; DISPLAY is set
+
 $ easygen -ts '{{printf "%x" .Age}}' /tmp/age
 10
 
