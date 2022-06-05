@@ -105,6 +105,9 @@ John DOE's full name is 7 letters long.
 $ easygen -ts '{{ $wanted := regexpFindString .FirstName `(?i)^john$` }} {{- if gt (len $wanted) 0 -}} {{.FirstName}} Found!{{end}}' /tmp/name
 John Found!
 
+$ easygen -ts '{{ $wanted := regexpFindString .FirstName `(?i)^john$` }} {{- if $wanted -}} {{.FirstName}} Found!{{end}}' /tmp/name
+John Found!
+
 
 echo 'Name: some-init-method' > /tmp/var.yaml
 
