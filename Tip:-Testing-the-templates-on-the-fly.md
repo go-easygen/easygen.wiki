@@ -146,6 +146,9 @@ These rights belong to those people
 $ easygen -ts '{{ coalesce .StrTest "Something else" }}' test/strings.yaml 
 These rights belong to those people
 
+$ easygen -ts '{{ coalesce .Colors }}' test/list0.yaml
+[red blue white]
+
 
 # Empty data
 
