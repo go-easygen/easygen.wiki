@@ -170,7 +170,7 @@ No description
 
 Note,
 
-- To fix `<no value>` in the output cause by the none-exist variables, 
+- To fix `<no value>` in the output cause by the none-exist variables,  
   I had to use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}` before.
   E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"  
   With the help of `coalesce`, it is now much simpler.
