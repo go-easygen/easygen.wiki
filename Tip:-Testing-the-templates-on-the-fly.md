@@ -133,25 +133,52 @@ You can make use any existing test files. E.g., under `/path/to/go-easygen/easyg
 ```
 $ easygen -ts '{{ regexpReplaceAllString .StrTest "(?i)th[eo]se" "the" }}' test/strings.yaml 
 the rights belong to the people
+```
+
+### Dealing with missing data
+
+```
+# No missing data
+
+$ easygen -ts '{{ .StrTest }}' test/strings.yaml
+These rights belong to those people
 
 $ easygen -ts '{{ coalesce .StrTest "Something else" }}' test/strings.yaml 
 These rights belong to those people
 
+
+# Empty data
+
+$ easygen -ts '"{{ .StrEmpty }}"' test/strings.yaml
+""
+
 $ easygen -ts '{{ coalesce .StrEmpty "Something else" }}' test/strings.yaml 
 Something else
+
+
+# Missing data
+
+$ easygen -ts '"{{ .StrNone }}"' test/strings.yaml
+"<no value>"
+
+$ easygen -ts '{{ coalesce .StrNone "Not exist" }}' test/strings.yaml
+Not exist
+
+$ easygen -ts '{{ coalesce .Description "No description" }}' test/strings.yaml
+No description
 ```
 
 Note,
 
-- The `coalesce` example: `{{ coalesce .Description "No description" }}`. See [add coalesce example on variables](https://github.com/go-easygen/easygen/commit/ed504a18056dac641798ee80e1bf7d1e7cc50669). However, note that it [only works for variables that do exist](https://github.com/go-easygen/easygen/commit/23ee6943d7f8396676dcf5a17a4f24a3177fdea6#diff-9a57dd393e1e824eede4281e3d79992597d6ac7ca6925a4eb98ed8eaa7e6f138R214-R219).
 - To fix `<no value>` in the output cause by the none-exist variables, 
-  use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}`.  
-  E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"
+  I had to use `{{if .Var}}{{.Var}}{{else}}No Value{{end}}` before.
+  E.g., see "[fix `<no value>`](https://github.com/go-sqlparser/current/commit/a897bade76e7f56fe9a02461a2da4905f63cb16f)"  
+  With the help of `coalesce`, it is now much simpler.
 
 
-Ref
+## Ref
 
-The [binary comparison operators](https://pkg.go.dev/text/template#hdr-Functions):
+### The [binary comparison operators](https://pkg.go.dev/text/template#hdr-Functions)
 
 ```
 eq
