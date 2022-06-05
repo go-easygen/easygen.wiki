@@ -166,6 +166,12 @@ Not exist
 
 $ easygen -ts '{{ coalesce .Description "No description" }}' test/strings.yaml
 No description
+
+$ env | grep DISPLAY
+DISPLAY=:0
+
+$ easygen -ts '{{ coalesce (ENV "DISPLAY") "0" }}{{ coalesce (ENV "NONONO") "-1" }}' /tmp/age
+:0-1
 ```
 
 Note,
