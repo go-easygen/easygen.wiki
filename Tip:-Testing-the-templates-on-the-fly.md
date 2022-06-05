@@ -102,6 +102,10 @@ John's full name is 7 letters long.
 $ easygen -ts "{{.FirstName}} {{clk2ss .LastName}}'s full name is "'{{len (printf "%s%s" .FirstName .LastName)}} letters long.' /tmp/name
 John DOE's full name is 7 letters long.
 
+$ easygen -ts '{{ $wanted := regexpFindString .FirstName `(?i)^john$` }} {{- if gt (len $wanted) 0 -}} {{.FirstName}} Found!{{end}}' /tmp/name
+John Found!
+
+
 echo 'Name: some-init-method' > /tmp/var.yaml
 
 $ easygen -ts '{{.Name}} {{6 | minus1}} {{minus1 6}} {{clk2lc .Name}} {{clk2uc .Name}}' /tmp/var
