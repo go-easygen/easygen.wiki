@@ -96,6 +96,9 @@ $ easygen -ts '{{timestamp "unix"}}' /tmp/age
 
 echo '{FirstName: John, LastName: Doe}' > /tmp/name.yaml
 
+$ easygen -ts '{{ print "Concatenated: " .FirstName "." .LastName }}' /tmp/name.yaml
+Concatenated: John.Doe
+
 $ easygen -ts '{{.FirstName}}'\''s full name is {{printf "%s%s" .FirstName .LastName | len}} letters long.' /tmp/name
 John's full name is 7 letters long.
 
@@ -107,6 +110,9 @@ John Found!
 
 $ easygen -ts '{{ $wanted := regexpFindString .FirstName `(?i)^john$` }} {{- if $wanted -}} {{.FirstName}} Found!{{end}}' /tmp/name
 John Found!
+
+$ easygen -ts '{{ if false }}F{{else if true}}in else if{{end}}' /tmp/name.yaml
+in else if
 
 
 echo 'Name: some-init-method' > /tmp/var.yaml
