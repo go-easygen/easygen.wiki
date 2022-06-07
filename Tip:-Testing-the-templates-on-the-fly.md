@@ -72,6 +72,9 @@ $ easygen -ts '{{.Age}} {{ENV "SHELL"}}{{ENV "DISPLAY"}} ({{ENV "NONONO"}})' /tm
 $ easygen -ts '{{ if eq (ENV "SHELL") "/bin/bash" }}Shell is bash{{end}}; {{ if ne (ENV "DISPLAY") "" }}DISPLAY is set{{end}}' /tmp/age
 Shell is bash; DISPLAY is set
 
+$ easygen -ts '{{ if false }}F{{else if true}}in else if{{end}}' /tmp/age
+in else if
+
 $ easygen -ts '{{printf "%x" .Age}}' /tmp/age
 10
 
@@ -110,9 +113,6 @@ John Found!
 
 $ easygen -ts '{{ $wanted := regexpFindString .FirstName `(?i)^john$` }} {{- if $wanted -}} {{.FirstName}} Found!{{end}}' /tmp/name
 John Found!
-
-$ easygen -ts '{{ if false }}F{{else if true}}in else if{{end}}' /tmp/name.yaml
-in else if
 
 
 echo 'Name: some-init-method' > /tmp/var.yaml
