@@ -72,6 +72,10 @@ $ easygen -ts '{{.Age}} {{ENV "SHELL"}}{{ENV "DISPLAY"}} ({{ENV "NONONO"}})' /tm
 $ easygen -ts '{{ if eq (ENV "SHELL") "/bin/bash" }}Shell is bash{{end}}; {{ if ne (ENV "DISPLAY") "" }}DISPLAY is set{{end}}' /tmp/age
 Shell is bash; DISPLAY is set
 
+$ easygen -ts '{{$underAge := lt .Age 16}}{{ if not $underAge }}toast{{else}}no drinking{{end}}' /tmp/age
+toast
+# see https://pkg.go.dev/text/template#hdr-Functions
+
 $ easygen -ts '{{ if false }}F{{else if true}}in else if{{end}}' /tmp/age
 in else if
 
