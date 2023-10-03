@@ -63,7 +63,7 @@ echo "Age: 16" > /tmp/age.yaml
 $ easygen -ts "{{.Age}}" /tmp/age
 16
 
-$ easygen -ts '{{$age := .Age}}{{$age}}' /tmp/age
+$ easygen -ts '{{$age := .Age}}{{/* comments allowed but no extra spaces allowed outside comments */}}{{$age}}' /tmp/age
 16
 
 $ easygen -ts '{{.Age}} {{ENV "SHELL"}}{{ENV "DISPLAY"}} ({{ENV "NONONO"}})' /tmp/age
