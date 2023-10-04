@@ -114,6 +114,29 @@ From the [docs for text/template][2] (serves as interface docs for html/template
   [1]: https://play.golang.org/p/Use8Za8vwey
   [2]: https://golang.org/pkg/text/template/
 
+### [Access a map value using a variable key in a Go template](https://stackoverflow.com/questions/26152088/access-a-map-value-using-a-variable-key-in-a-go-template)
+
+> So one can lookup a constant key on variable map $x with `$x.key1`, but is it possible to do `amap.$key`?
+
+A simpler way would be to do: `{{.Amap.key1}}`. However, this will only work if the key is alphanumeric. If not, you'll need to access it using `index`.
+
+`{{index .Amap "key1"}}`
+
+From the [documentation][https://golang.org/pkg/text/template/#hdr-Arguments]:
+```
+- The name of a key of the data, which must be a map, preceded
+  by a period, such as
+	.Key
+  The result is the map element value indexed by the key.
+  Key invocations may be chained and combined with fields to any
+  depth:
+    .Field1.Key1.Field2.Key2
+  Although the key must be an alphanumeric identifier, unlike with
+  field names they do not need to start with an upper case letter.
+  Keys can also be evaluated on variables, including chaining:
+    $x.key1.key2
+```
+
 
 ### [How do I access array item (arr\[2\]) in templates?](https://stackoverflow.com/questions/31235211/go-templates-how-do-i-access-array-item-arr2-in-templates)
 
