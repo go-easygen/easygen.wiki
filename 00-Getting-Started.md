@@ -8,9 +8,15 @@ The data are provided in [.YAML](https://github.com/Animosity/CraftIRC/wiki/Comp
 
 ```yaml
 # individual variables
-ColorRed:   red  
-ColorBlue:  blue 
-ColorWhite: white
+Name: html2md
+ProgramName: html2md
+PackageName: main
+
+# nested individual variables
+Colormaps:
+  ColorRed:   red  
+  ColorBlue:  blue 
+  ColorWhite: white
 
 # Simple string, to demo the string `split` function
 Colorlist: red blue white
@@ -43,6 +49,13 @@ The result is in [list0.ref](https://github.com/go-easygen/easygen/blob/master/t
 
 ```
 The colors are: red, blue, white, .
+```
+
+[Testing the templates on the fly](https://github.com/go-easygen/easygen/wiki/Tip:-Testing-the-templates-on-the-fly#testing-the-templates-on-the-fly):
+
+```sh
+$ easygen -ts 'The color maps are: {{range $key, $value := .Colormaps}}{{$key}}={{$value}}, {{end}}.' example
+The color maps are: ColorBlue=blue, ColorRed=red, ColorWhite=white, .
 ```
 
 ### Examples from other test cases
